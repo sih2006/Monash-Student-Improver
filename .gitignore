@@ -1,0 +1,14 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# App data: the local database holds personal data
+backend/data/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/*

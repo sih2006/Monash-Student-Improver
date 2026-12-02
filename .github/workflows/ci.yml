@@ -1,0 +1,33 @@
+# Runs every test on each push and pull request.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: No .env file in the repository
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$'; then echo "A .env file is committed."; exit 1; fi
+      - name: Backend tests
+        working-directory: backend
+        run: node --test
+      - name: Web tests
+        working-directory: web
+        run: node --test

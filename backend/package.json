@@ -1,0 +1,9 @@
+{
+  "name": "monash-student-improver-backend",
+  "version": "0.1.0",
+  "description": "The improver's backend. No packages to install: it uses only what comes with Node.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node src/server.js", "test": "node --test" }
+}
