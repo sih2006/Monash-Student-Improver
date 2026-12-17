@@ -6,6 +6,8 @@ Guidance for Claude Code in this repository.
 
 The improver: stats from 1 to 99, tests and mind games, and a 3D figure, for one Monash University Malaysia student. It is the second half of a pair; the tracker (Everything-A-Monash-Malaysia-Student-Would-Need) keeps the records. The improver reads the tracker only through `GET /api/improver/life` and never writes to it.
 
+Start every session by reading [docs/handoff/STATUS.md](docs/handoff/STATUS.md), and update it at the end of every piece of work.
+
 ## Rules
 
 - No AI stamps: no "written by" lines in documents, no AI co-author line in commits, no "generated with" line in pull requests.

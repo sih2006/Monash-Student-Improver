@@ -28,9 +28,11 @@ Without the tracker the improver still works, from the tests alone, and says so 
 ## Test it
 
 ```sh
-cd backend && node --test
-cd web && node --test
+cd backend && node --test     # 6 tests
+cd web && node --test         # 5 tests
 ```
+
+What is built, what is tested and what is still open: [docs/handoff/STATUS.md](docs/handoff/STATUS.md).
 
 ## How it is built
 
